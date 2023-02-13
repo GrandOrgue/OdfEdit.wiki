@@ -1,5 +1,5 @@
 Here is what the application looks like in Windows 10 :
 
-![screenshot](https://user-images.githubusercontent.com/51839171/175939310-3443cef6-a6aa-4885-8eb1-e68a7eb22dc7.png)
+![main window screenshot v2 2](https://user-images.githubusercontent.com/51839171/218592097-3c92fc40-c6dd-4f67-af97-0b15414e62f0.png)
 
-For any bug report or suggestion for new features, please raise it in the "Issues" of this repository.
+For any bug report or suggestion for new features, please raise it in the Issues or Discussions of this repository.
