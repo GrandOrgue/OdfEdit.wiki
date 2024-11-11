@@ -1,5 +1,5 @@
 Here is what the application looks like in Windows 10 :
 
-![main window screenshot v2 2](https://user-images.githubusercontent.com/51839171/218592097-3c92fc40-c6dd-4f67-af97-0b15414e62f0.png)
+![OdfEdit_v2 15_picture](https://github.com/user-attachments/assets/b0c49068-06b3-4076-b4ac-1e61b86339f0)
 
 For any bug report or suggestion for new features, please raise it in the Issues or Discussions of this repository.
